@@ -89,6 +89,12 @@ places:
   - name: "Guiyang"
     coords: [106.7, 26.6]
     size: 2
+  - name: "Chengdu"
+    coords: [104.1, 30.7]
+    size: 2
+  - name: "Yining"
+    coords: [81.3, 43.9]
+    size: 2
 
   # Southeast Asia
   - name: "Bangkok"
