@@ -89,6 +89,9 @@ places:
   - name: "Guiyang"
     coords: [106.7, 26.6]
     size: 2
+  - name: "Wuhan"
+    coords: [114.3, 30.6]
+    size: 2
   - name: "Chengdu"
     coords: [104.1, 30.7]
     size: 2
